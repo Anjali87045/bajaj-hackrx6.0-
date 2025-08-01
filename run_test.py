@@ -1,7 +1,7 @@
 import requests
 import json
 
-url = "http://localhost:8000/api/v1/hackrx/run"
+url = "https://bajaj-hackrx6-0.onrender.com/api/v1/hackrx/run"
 headers = {
     "Authorization": "Bearer 1afce89a645e9444992be410e63273556350cd965e52bb231a2a435e5c3d407e",
     "Content-Type": "application/json"
