@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+pdfplumber
+pytesseract
+python-docx
+unstructured[all-docs]
+sentence-transformers
+rank_bm25
+faiss-cpu
+openai
+python-dotenv
+pandas
+numpy
+pyarrow
+tiktoken
+Pillow
+pdf2image
